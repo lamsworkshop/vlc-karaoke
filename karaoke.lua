@@ -1,4 +1,4 @@
--- save this file to /usr/lib/???/vlc/lua/intf/karaoke.lua
+-- save this file to /usr/lib/arm-linux-gnueabihf/vlc/lua/intf/karaoke.lua
 -- VLC media player 3.0.23 Vetinari (revision 3.0.23-2-0-g79128878dd)
 
 local function pl_equal(p1, p2)
